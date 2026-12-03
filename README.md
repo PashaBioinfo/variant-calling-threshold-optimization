@@ -1,2 +1,2 @@
-### variant-calling-threshold-optimization
+### Variant Calling Threshold Optimization
 Work in Progress
