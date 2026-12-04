@@ -3,7 +3,7 @@
 # Create directories
 mkdir NA12878
 cd NA12878/
-mkdir -p fastq hg19 giab
+mkdir -p fastq hg19 giab alignment variant fastqc hap.py-qual
 
 # Download NA12878 reads
 cd NA12878/fastq
