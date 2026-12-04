@@ -9,7 +9,6 @@
 *.fa.gz
 *.fai
 *.bwt
-*.pac
 *.ann
 *.amb
 *.sa
