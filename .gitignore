@@ -17,10 +17,10 @@
 *.csv.gz
 *.txt
 
-fastq/
-fastqc/
-hg19/
-alignment/
-variant/
-giab/
-hap.py-qual/
+NA12878/fastq/
+NA12878/fastqc/
+NA12878/hg19/
+NA12878/alignment/
+NA12878/variant/
+NA12878/giab/
+NA12878/hap.py-qual/
