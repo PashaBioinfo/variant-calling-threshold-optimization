@@ -15,6 +15,7 @@
 *.bed
 *.csv.gz
 *.txt
+
 NA12878/fastq/
 NA12878/fastqc/
 NA12878/hg19/
