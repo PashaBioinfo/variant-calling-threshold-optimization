@@ -27,5 +27,3 @@ grep '^>' ../hg19/chr20_happy.fa
 # Run hap.py and check F1 values for INDELs and SNPs
 conda activate happy
 hap.py HG001_benchmark_chr20_2mb.vcf.gz ../variant/renamed.vcf.gz -f HG001_benchmark_chr20_2mb.bed -r ../hg19/chr20_happy.fa -o ../hap.py-qual/result --roc QUAL --engine vcfeval --threads 4
-zcat ../hap.py-qual/result.roc.Locations.INDEL.csv.gz | awk -F',' 'NR>1 {print $7, $11}' | sort -k2 -g -r | head -10 | awk 'BEGIN {print "QUAL F1"} {print}' | column -t
-zcat ../hap.py-qual/result.roc.Locations.SNP.csv.gz | awk -F',' 'NR>1 {print $7, $11}' | sort -k2 -g -r | head -10 | awk 'BEGIN {print "QUAL F1"} {print}' | column -t
