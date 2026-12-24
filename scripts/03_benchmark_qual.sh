@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/usr/bin/env bas
 
 # Inspect benchmark VCF/BED 
 cd ../giab
