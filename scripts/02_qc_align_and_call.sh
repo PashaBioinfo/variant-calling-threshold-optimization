@@ -30,4 +30,4 @@ echo "$(samtools depth -a -b chr20_2mb.bed NA12878_marked.bam | awk '$3>=15 {cou
 # Reference indexing and variant calling with FreeBayes
 samtools faidx ../hg19/chr20.fa
 
-freebayes -f ../hg19/chr20.fa -b NA12878_marked.bam --genotype-qualities > ../variant/raw.vc
+freebayes -f ../hg19/chr20.fa -b NA12878_marked.bam --genotype-qualities > ../variant/raw.vcf
